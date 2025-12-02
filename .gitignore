@@ -1,0 +1,18 @@
+# Python
+_pycache_/
+*.pyc
+python-project/venv/
+python-project/*.egg-info/
+python-project/dist/
+
+# Java
+java-project/build/
+java-project/reports/
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# General
+*.log
